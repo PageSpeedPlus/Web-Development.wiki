@@ -1,3 +1,9 @@
+## Typographie & Fonts
+
+* [15 Best Google Fonts by the Numbers (Tips on Usage)](https://kinsta.com/blog/best-google-fonts/)
+
+***
+
 ## Website Suche
 
 * https://www.algolia.com/
