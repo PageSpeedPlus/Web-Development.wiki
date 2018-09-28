@@ -39,10 +39,10 @@ Dieses kleine Tool brauchst du nur, wenn du Einfluss auf den Ablauf der von dir 
 Überblick über wirklich hilfreiche und wichtige Links fehlt. Insbesondere der Umgang mit CSS3 und HTML5 erfordert das ständige Nachschlagen nach Browsersunterstützung und der Suche nach passenden Alternativen.
 
 ### White Paper
-* [Front-End Performance Checklist 2018 [PDF, Apple Pages]](https://www.smashingmagazine.com/2018/01/front-end-performance-checklist-2018-pdf-pages/)
 * [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
 ### Checklisten
+* [Front-End Performance Checklist 2018 [PDF, Apple Pages]](https://www.smashingmagazine.com/2018/01/front-end-performance-checklist-2018-pdf-pages/)
 * [Designers Web Performance Checklist](https://jonyablonski.com/designers-wpo-checklist/)
 
 ### Wiki
@@ -53,11 +53,11 @@ Dieses kleine Tool brauchst du nur, wenn du Einfluss auf den Ablauf der von dir 
 * **[Mozilla CSS Erweiterungen](https://developer.mozilla.org/en-US/docs/Web/CSS/Mozilla_Extensions):** Referenz aller mozilla-spezifischen CSS-Eigenschaften mit Erklärung derselben.
 
 ### Infoseiten
-* **When Can I use** …: Eine der wichtigsten Übersichtsseiten über die Unterstützung moderner Techniken in den diversen Versionen der Browser.
-* **HTML5 Please**: eine der wichtigsten Seiten zu HTML5 und – entgegen der Namensgebung – CSS3. Sie gibt Infos über alle Techniken, ob deren Einsatz empfehlenswert ist (meist basierend auf der Browserunterstützung) und informiert über eventuelle Polyfills.
-* **HTML5Doctor**: in meinen Augen die beste Seite mit Basisinformationen zu HTML5. Mit umfassenden Artikeln und einem hilfreichen Element-Index.
-* **HTML5 rocks**: Extrem umfangreiches Angebot rund um HTML5 von Google.
-* **Web Standards Curriculum**: Ursprünglich von Opera erstellte Sammlung von Tutorials zu Fragen der Frontenentwicklung. Zur besseren inhaltlichen Pflege wurden die Texte zwischenzeitlich dem W3C übergeben.
+* **[When Can I use](http://caniuse.com/)** …: Eine der wichtigsten Übersichtsseiten über die Unterstützung moderner Techniken in den diversen Versionen der Browser.
+* **[HTML5 Please](http://html5please.com/)**: eine der wichtigsten Seiten zu HTML5 und – entgegen der Namensgebung – CSS3. Sie gibt Infos über alle Techniken, ob deren Einsatz empfehlenswert ist (meist basierend auf der Browserunterstützung) und informiert über eventuelle Polyfills.
+* **[HTML5Doctor](http://html5doctor.com/)**: in meinen Augen die beste Seite mit Basisinformationen zu HTML5. Mit umfassenden Artikeln und einem hilfreichen Element-Index.
+* **[HTML5 rocks](http://www.html5rocks.com/en/)**: Extrem umfangreiches Angebot rund um HTML5 von Google.
+* **[Web Standards Curriculum](http://www.w3.org/community/webed/wiki/Main_Page)**: Ursprünglich von Opera erstellte Sammlung von Tutorials zu Fragen der Frontenentwicklung. Zur besseren inhaltlichen Pflege wurden die Texte zwischenzeitlich dem W3C übergeben.
 
 ### Demoseiten
 * [HTML 5 Demos and Examples](https://html5demos.com/)
