@@ -19,7 +19,7 @@
 * https://buefy.github.io/#/documentation/start
 * https://github.com/postare/bulma-modal-fx
 
-### UIkit
+### [UIkit](https://getuikit.com/)
 A curated list of awesome UIkit tools and resources.
 
 #### Tests
