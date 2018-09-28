@@ -1,17 +1,6 @@
-## Typographie & Fonts
+## Frameworks & Komponenten
 
-* [15 Best Google Fonts by the Numbers (Tips on Usage)](https://kinsta.com/blog/best-google-fonts/)
-
-***
-
-## Website Suche
-
-* https://www.algolia.com/
-* https://cse.google.com/cse/all
-
-
-## Bootstrap
-
+### Bootstrap
 * https://getbootstrap.com/docs/4.0/examples/blog/#
 * https://www.bootply.com/new#
 * http://angrytools.com/bootstrap/editor/
@@ -19,9 +8,7 @@
 * http://www.prepbootstrap.com/bootstrap-template
 * https://hackerthemes.com/bootstrap-cheatsheet/
 
-
-## Bulma - CSS3 Flexbox Framework
-
+### Bulma - CSS3 Flexbox Framework
 * https://bulma.io/documentation/overview/
 * https://caniuse.com/#feat=flexbox
 * https://jenil.github.io/bulmaswatch/
@@ -32,9 +19,77 @@
 * https://buefy.github.io/#/documentation/start
 * https://github.com/postare/bulma-modal-fx
 
+### Website Suche
+* https://www.algolia.com/
+* https://cse.google.com/cse/all
+
+### [Introduction to CSS Animations](http://cssanimate.com/)
+
+### [hint.css – gestylte Tooltips nur mit CSS](https://www.perun.net/2013/02/04/hint-css-gestylte-tooltips-nur-mit-css/)
+
+### [Reframe.js](https://github.com/dollarshaveclub/reframe.js)
+Reframe.js macht nicht responsive Elemente responsiv. Erdacht für die Verwendung mit iFrames und Videos, belastet das lediglich 1,3 KB große JavaScript-Plugin die Ladezeit deiner Website nur unmerklich.
+
+### [Wait! Animate](http://waitanimate.eggbox.io/#/)
+Dieses kleine Tool brauchst du nur, wenn du Einfluss auf den Ablauf der von dir erstellten Animationen dergestalt nehmen willst, dass sie benutzerdefinierten Pausen enthalten sollen. Ohne das Werkzeug sind Animationspausen auf den intialen Start der Animation beschränkt. Mit Wait! Animate erstellst du Verzögerungen an beliebiger Stelle.
+
+***
+
+## Dokus, Guides & Ressourcen
+Überblick über wirklich hilfreiche und wichtige Links fehlt. Insbesondere der Umgang mit CSS3 und HTML5 erfordert das ständige Nachschlagen nach Browsersunterstützung und der Suche nach passenden Alternativen.
+
+### White Paper
+* [Front-End Performance Checklist 2018 [PDF, Apple Pages]](https://www.smashingmagazine.com/2018/01/front-end-performance-checklist-2018-pdf-pages/)
+* [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
+### Checklisten
+* [Designers Web Performance Checklist](https://jonyablonski.com/designers-wpo-checklist/)
+
+### Wiki
+* **[CSS3-Files.com](http://www.css3files.com/)**
+* **[HTML5Doctor](http://html5doctor.com/)**: in meinen Augen die beste Seite mit Basisinformationen zu HTML5. Mit umfassenden Artikeln und einem hilfreichen Element-Index.
+* **[HTML5: Edition for Web Authors](https://dev.w3.org/html5/spec-author-view/):** Wer tatsächlich die Specs lesen möchte sollte diese Version nehmen. Darin sind nur die für uns Entwickler wichtigen Infos notiert, nicht die Hinweise für Browserhersteller.
+* **[WebKit CSS extensions](https://developer.mozilla.org/en-US/docs/Web/CSS/Mozilla_Extensions):** Übersicht über alle (?) Webkit-spezifischen CSS-Eigenschaften mit verlinkter Infoseite.
+* **[Mozilla CSS Erweiterungen](https://developer.mozilla.org/en-US/docs/Web/CSS/Mozilla_Extensions):** Referenz aller mozilla-spezifischen CSS-Eigenschaften mit Erklärung derselben.
+
+### Infoseiten
+* **When Can I use** …: Eine der wichtigsten Übersichtsseiten über die Unterstützung moderner Techniken in den diversen Versionen der Browser.
+* **HTML5 Please**: eine der wichtigsten Seiten zu HTML5 und – entgegen der Namensgebung – CSS3. Sie gibt Infos über alle Techniken, ob deren Einsatz empfehlenswert ist (meist basierend auf der Browserunterstützung) und informiert über eventuelle Polyfills.
+* **HTML5Doctor**: in meinen Augen die beste Seite mit Basisinformationen zu HTML5. Mit umfassenden Artikeln und einem hilfreichen Element-Index.
+* **HTML5 rocks**: Extrem umfangreiches Angebot rund um HTML5 von Google.
+* **Web Standards Curriculum**: Ursprünglich von Opera erstellte Sammlung von Tutorials zu Fragen der Frontenentwicklung. Zur besseren inhaltlichen Pflege wurden die Texte zwischenzeitlich dem W3C übergeben.
+
+### Demoseiten
+* HTML 5 Demos and Examples
+* HTML5 – Information and samples for HTML5 and related APIs
+* CSS3 – Information and samples
+* DOCTYPEhtml.net: HTML5- und CSS3-Demos
+
+### Blogs
+* **CSS-Tricks**: Immer interessantes, englischsprachiges Blog, das sich vor allem mit CSS beschäftigt.
+* **Smashingmagazine**: Immer interessantes, englischsprachiges Blog aus Freiburg, das sich um alle Aspekte moderner Webentwicklung kümmert.
+* **Chris Heilmann**: Chris Heilmann glänzt in seinem Blog mit unterhaltsamen, inspirierenden und teilweise lehrreichen Vorträgen. Doch man sollte auch seine immer wieder eingestreuten nachdenklichen Artikel nicht übersehen. Gerade diese finde ich lesenswert.
+
+### Tools
+* **CSS-Selectors**: Diverse Selektoren an einem beispielhaften HTML-Konstrukt austesten.
+* **CSS3.Mikeplate.com**: CSS3-Eigenschaften direkt im Browser manipulieren, den Effekt sehen und den dazugehörigen Quellcode kopieren.
+* **Colorzilla Gradient Editor**: Wie in einem Bildbearbeitungsprogramm einen Verlauf erstellen und den CSS3-Code erzeugen lassen. Dieses Tool gibt auch die vor Kurzem geänderte offizielle Verlaufssyntax aus. Man kann sich neben der passenden IE-Filter auch ein SVG für den IE9 erstellen lassen.
+* **i2Style**: Dieses Tool greift einem visuell bei der Erstellung von Buttons unter die Arme.
+* **Westciv Animations-Tool**: Animationen visuell erstellen, natürlich mit Codeausgabe.
+* **DataURI-Konverter**: aus Bildern Inline-Bilder mittels data-uri erstellen. Funktioniert leider nicht unterhalb des IE8.
+* **rgab-argb-Konverter**: Das Tool konvertiert rgba-Werte in einen Hex-Wert, den man dann in einen IE-Filter einsetzen kann.
+
+
+***
+
+## Artikel
+
+### Typographie & Fonts
+* [15 Best Google Fonts by the Numbers (Tips on Usage)](https://kinsta.com/blog/best-google-fonts/)
+
+***
 
 ## Referenzen
-
 * https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/
 * https://developers.google.com/web/progressive-web-apps/
 * https://developers.google.com/speed/
