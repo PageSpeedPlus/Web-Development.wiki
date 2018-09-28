@@ -60,24 +60,24 @@ Dieses kleine Tool brauchst du nur, wenn du Einfluss auf den Ablauf der von dir 
 * **Web Standards Curriculum**: Ursprünglich von Opera erstellte Sammlung von Tutorials zu Fragen der Frontenentwicklung. Zur besseren inhaltlichen Pflege wurden die Texte zwischenzeitlich dem W3C übergeben.
 
 ### Demoseiten
-* HTML 5 Demos and Examples
-* HTML5 – Information and samples for HTML5 and related APIs
-* CSS3 – Information and samples
-* DOCTYPEhtml.net: HTML5- und CSS3-Demos
+* [HTML 5 Demos and Examples](https://html5demos.com/)
+* [HTML5 – Information and samples for HTML5 and related APIs](https://robertnyman.com/html5/)s
+* [CSS3 – Information and samples](http://robertnyman.com/css3/)
+* [DOCTYPEhtml.net: HTML5- und CSS3-Demos](http://doctypehtml.net/)
 
 ### Blogs
-* **CSS-Tricks**: Immer interessantes, englischsprachiges Blog, das sich vor allem mit CSS beschäftigt.
-* **Smashingmagazine**: Immer interessantes, englischsprachiges Blog aus Freiburg, das sich um alle Aspekte moderner Webentwicklung kümmert.
-* **Chris Heilmann**: Chris Heilmann glänzt in seinem Blog mit unterhaltsamen, inspirierenden und teilweise lehrreichen Vorträgen. Doch man sollte auch seine immer wieder eingestreuten nachdenklichen Artikel nicht übersehen. Gerade diese finde ich lesenswert.
+* **[CSS-Tricks](http://css-tricks.com/)**: Immer interessantes, englischsprachiges Blog, das sich vor allem mit CSS beschäftigt.
+* **[Smashingmagazine](http://smashingmagazine.com/)**: Immer interessantes, englischsprachiges Blog aus Freiburg, das sich um alle Aspekte moderner Webentwicklung kümmert.
+* **[Chris Heilmann](http://christianheilmann.com/)**: Chris Heilmann glänzt in seinem Blog mit unterhaltsamen, inspirierenden und teilweise lehrreichen Vorträgen. Doch man sollte auch seine immer wieder eingestreuten nachdenklichen Artikel nicht übersehen. Gerade diese finde ich lesenswert.
 
 ### Tools
-* **CSS-Selectors**: Diverse Selektoren an einem beispielhaften HTML-Konstrukt austesten.
-* **CSS3.Mikeplate.com**: CSS3-Eigenschaften direkt im Browser manipulieren, den Effekt sehen und den dazugehörigen Quellcode kopieren.
-* **Colorzilla Gradient Editor**: Wie in einem Bildbearbeitungsprogramm einen Verlauf erstellen und den CSS3-Code erzeugen lassen. Dieses Tool gibt auch die vor Kurzem geänderte offizielle Verlaufssyntax aus. Man kann sich neben der passenden IE-Filter auch ein SVG für den IE9 erstellen lassen.
-* **i2Style**: Dieses Tool greift einem visuell bei der Erstellung von Buttons unter die Arme.
-* **Westciv Animations-Tool**: Animationen visuell erstellen, natürlich mit Codeausgabe.
-* **DataURI-Konverter**: aus Bildern Inline-Bilder mittels data-uri erstellen. Funktioniert leider nicht unterhalb des IE8.
-* **rgab-argb-Konverter**: Das Tool konvertiert rgba-Werte in einen Hex-Wert, den man dann in einen IE-Filter einsetzen kann.
+* **[CSS-Selectors](http://twostepmedia.co.uk/cssselectors/)**: Diverse Selektoren an einem beispielhaften HTML-Konstrukt austesten.
+* **[CSS3.Mikeplate.com](http://css3.mikeplate.com/)**: CSS3-Eigenschaften direkt im Browser manipulieren, den Effekt sehen und den dazugehörigen Quellcode kopieren.
+* **[Colorzilla Gradient Editor](http://www.colorzilla.com/gradient-editor/)**: Wie in einem Bildbearbeitungsprogramm einen Verlauf erstellen und den CSS3-Code erzeugen lassen. Dieses Tool gibt auch die vor Kurzem geänderte offizielle Verlaufssyntax aus. Man kann sich neben der passenden IE-Filter auch ein SVG für den IE9 erstellen lassen.
+* **[i2Style](http://www.sciweavers.org/i2style)**: Dieses Tool greift einem visuell bei der Erstellung von Buttons unter die Arme.
+* **[Westciv Animations-Tool](http://westciv.com/tools/animations/)**: Animationen visuell erstellen, natürlich mit Codeausgabe.
+* **[DataURI-Konverter](http://boazsender.github.com/datauri/)**: aus Bildern Inline-Bilder mittels data-uri erstellen. Funktioniert leider nicht unterhalb des IE8.
+* **[RGAB/ARGB-Konverter](http://beijingyoung.com/articles/rgba-argb-converter/)**: Das Tool konvertiert rgba-Werte in einen Hex-Wert, den man dann in einen IE-Filter einsetzen kann.
 
 
 ***
