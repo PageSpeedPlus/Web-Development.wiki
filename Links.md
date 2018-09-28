@@ -70,7 +70,13 @@ Dieses kleine Tool brauchst du nur, wenn du Einfluss auf den Ablauf der von dir 
 * **[Smashingmagazine](http://smashingmagazine.com/)**: Immer interessantes, englischsprachiges Blog aus Freiburg, das sich um alle Aspekte moderner Webentwicklung kümmert.
 * **[Chris Heilmann](http://christianheilmann.com/)**: Chris Heilmann glänzt in seinem Blog mit unterhaltsamen, inspirierenden und teilweise lehrreichen Vorträgen. Doch man sollte auch seine immer wieder eingestreuten nachdenklichen Artikel nicht übersehen. Gerade diese finde ich lesenswert.
 
-### Tools
+***
+
+## Tools
+Use these tools to help make your work accessible. [More Info](http://accessibility.voxmedia.com/#tools-1)
+
+### HTML, CSS, JS
+
 * **[CSS-Selectors](http://twostepmedia.co.uk/cssselectors/)**: Diverse Selektoren an einem beispielhaften HTML-Konstrukt austesten.
 * **[CSS3.Mikeplate.com](http://css3.mikeplate.com/)**: CSS3-Eigenschaften direkt im Browser manipulieren, den Effekt sehen und den dazugehörigen Quellcode kopieren.
 * **[Colorzilla Gradient Editor](http://www.colorzilla.com/gradient-editor/)**: Wie in einem Bildbearbeitungsprogramm einen Verlauf erstellen und den CSS3-Code erzeugen lassen. Dieses Tool gibt auch die vor Kurzem geänderte offizielle Verlaufssyntax aus. Man kann sich neben der passenden IE-Filter auch ein SVG für den IE9 erstellen lassen.
@@ -79,6 +85,19 @@ Dieses kleine Tool brauchst du nur, wenn du Einfluss auf den Ablauf der von dir 
 * **[DataURI-Konverter](http://boazsender.github.com/datauri/)**: aus Bildern Inline-Bilder mittels data-uri erstellen. Funktioniert leider nicht unterhalb des IE8.
 * **[RGAB/ARGB-Konverter](http://beijingyoung.com/articles/rgba-argb-converter/)**: Das Tool konvertiert rgba-Werte in einen Hex-Wert, den man dann in einen IE-Filter einsetzen kann.
 
+### Farbschema
+
+ - [WCAG 2.0 guidelines to review best practices](http://code.viget.com/interactive-wcag/#responsibility=design&level=aa),
+ - [WAVE (Web Accessibility Evaluation Tool) Chrome Extension to check accessibility across your products](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh?hl=en-US),
+ - [Web Accessibility Checker to check accessibility across your products](http://achecker.ca/checker/index.php),
+ - [Color Contrast Analyzer App to analyze color contrast](https://www.paciellogroup.com/resources/contrastanalyser/),
+ - [Color Palette Accessibility Checker to automatically check color combinations for passing contrast](https://accessibility.oit.ncsu.edu/tools/color-contrast/),
+ - [Color Extractor bookmarklet to find all colors in CSS and load them in the Color Palette Accessibility Checker](https://accessibility.oit.ncsu.edu/tools/color-extractor/),
+ - [Web Accessibility Checker to check accessibility across your products](http://achecker.ca/checker/index.php),
+ - [Color Safe to make accessible color palettes](http://colorsafe.co/),
+ - [Color Oracle to simulate color blindness](http://colororacle.org/index.html),
+ - [Sim Daltonism to simulate color blindness](https://michelf.ca/projects/sim-daltonism/),
+ - [Text over images accessibility tool](http://www.brandwood.com/a11y/)
 
 ***
 
