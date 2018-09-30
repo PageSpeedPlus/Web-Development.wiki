@@ -1,5 +1,12 @@
 ## Grundlagen
 
+### Standart Seiten
+- Impressum
+- Datenschutz
+**Optional**
+- Sitemap
+- Glossar
+
 ### Level 1
 - Kenne deine Zielgruppe
 - Kenne dein Unternehmen und Angebot
