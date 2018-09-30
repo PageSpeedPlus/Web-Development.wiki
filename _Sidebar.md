@@ -4,7 +4,7 @@
 * [Links](https://github.com/PageSpeedPlus/Web-Development/wiki/Links)
 
 ### Projekt Planung
-* [Content & Seiten](#)
+* [Content & Seiten](https://github.com/PageSpeedPlus/Web-Development/wiki/Content-Planung)
 
 ### Komponenten
 * [Preloader](https://github.com/PageSpeedPlus/Web-Development/wiki/Preloader)
