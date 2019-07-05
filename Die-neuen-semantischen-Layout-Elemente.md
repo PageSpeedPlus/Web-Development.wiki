@@ -130,6 +130,6 @@ Doch  **`<footer>`**  ist nicht für diesen Zweck geeignet. Er kann auch für an
 
 Die Antwort lautet nein. Es werden auch weiterhin auf herkömmliche Art erstellte Webseiten von allen Browsern korrekt dargestellt werden. Da aber die Suchmaschinen auch an der Spezifikation von HTML 5 mitgearbeitet haben, kann es nicht schaden auf die korrekte Verwendung der Elemente zu achten.
 
-Quelle:
+## Quelle:
 
  - [https://www.kritzelblog.de/techniken-fuer-webentwicklung/html-5-basics-semantische-layout-elemente/](https://www.kritzelblog.de/techniken-fuer-webentwicklung/html-5-basics-semantische-layout-elemente/)
