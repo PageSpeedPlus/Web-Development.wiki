@@ -1,3 +1,8 @@
+## Main Wikis
+  * [Ubuntu](https://github.com/PageSpeedPlus/ubuntu/wiki)
+  * [WordPress](https://github.com/PageSpeedPlus/wp-code-snippets/wiki)
+  * [Web Development](https://github.com/PageSpeedPlus/Web-Development/wiki)
+
 ### [Web Development](https://github.com/PageSpeedPlus/Web-Development/wiki)
 * [HTML](https://github.com/PageSpeedPlus/Web-Development/wiki/HTML)
   * [Die neuen semantischen Layout Elemente](https://github.com/PageSpeedPlus/Web-Development/wiki/Die-neuen-semantischen-Layout-Elemente)
