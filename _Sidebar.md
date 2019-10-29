@@ -21,6 +21,8 @@
     * [Preloader](https://github.com/PageSpeedPlus/Web-Development/wiki/Preloader)
     * [FlyOuts](https://github.com/PageSpeedPlus/Web-Development/wiki/FlyOuts)
     * [Copyright](https://github.com/PageSpeedPlus/Web-Development/wiki/Copyright)
+  * [Image](https://github.com/PageSpeedPlus/Web-Development/wiki/Image)
+    * [Retina](https://github.com/PageSpeedPlus/Web-Development/wiki/Image#Retina)
 * [CSS](https://github.com/PageSpeedPlus/Web-Development/wiki/CSS)
   * [CSSmatic](https://github.com/PageSpeedPlus/Web-Development/wiki/CSSmatic.com)
 * [PHP](https://github.com/PageSpeedPlus/Web-Development/wiki/PHP)
