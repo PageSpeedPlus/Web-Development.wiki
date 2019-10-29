@@ -16,7 +16,7 @@
 
 
 ### Business Websites
-* [Struktur & Inhalt](https://github.com/PageSpeedPlus/Web-Development/wiki/Content-Planung)
+* [Struktur & Inhalt](https://github.com/PageSpeedPlus/Web-Development/wiki/Struktur-&-Inhalt)
   * [Startseite](/Content-Planung#Startseite)
   * [Produkte/Dienstleistungen](/Content-Planung#Produkte-Dienstleistungen)
   * [Über Mich/Uns](/Content-Planung#Über-Mich-Uns)
