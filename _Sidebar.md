@@ -18,3 +18,4 @@
 ### Komponenten
 * [Preloader](https://github.com/PageSpeedPlus/Web-Development/wiki/Preloader)
 * [FlyOuts](https://github.com/PageSpeedPlus/Web-Development/wiki/FlyOuts)
+* [Copyright](https://github.com/PageSpeedPlus/Web-Development/wiki/Copyright)
