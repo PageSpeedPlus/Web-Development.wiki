@@ -7,7 +7,11 @@
 
 ### [Web Development](https://github.com/PageSpeedPlus/Web-Development/wiki)
 * [HTML](https://github.com/PageSpeedPlus/Web-Development/wiki/HTML)
-  * [Die neuen semantischen Layout Elemente](https://github.com/PageSpeedPlus/Web-Development/wiki/Die-neuen-semantischen-Layout-Elemente)
+  * [HTML Templates](https://github.com/PageSpeedPlus/Web-Development/wiki/HTML-Templates)
+    * [Layout Elemente](https://github.com/PageSpeedPlus/Web-Development/wiki/Die-neuen-semantischen-Layout-Elemente)
+      * [Preloader](https://github.com/PageSpeedPlus/Web-Development/wiki/Preloader)
+      * [FlyOuts](https://github.com/PageSpeedPlus/Web-Development/wiki/FlyOuts)
+      * [Copyright](https://github.com/PageSpeedPlus/Web-Development/wiki/Copyright)
 * [CSS](https://github.com/PageSpeedPlus/Web-Development/wiki/CSS)
   * [CSSmatic](https://github.com/PageSpeedPlus/Web-Development/wiki/CSSmatic.com)
 * [PHP](https://github.com/PageSpeedPlus/Web-Development/wiki/PHP)
@@ -26,7 +30,3 @@
 * [Local SEO](https://github.com/PageSpeedPlus/Web-Development/wiki/Local-SEO)
 
 
-### Komponenten
-* [Preloader](https://github.com/PageSpeedPlus/Web-Development/wiki/Preloader)
-* [FlyOuts](https://github.com/PageSpeedPlus/Web-Development/wiki/FlyOuts)
-* [Copyright](https://github.com/PageSpeedPlus/Web-Development/wiki/Copyright)
