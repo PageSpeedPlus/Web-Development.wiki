@@ -505,3 +505,10 @@ Highlighten beenden mit ```
 
 
 <p align="center"><a href="#"><img class="emoji" title=":arrow_backward:" alt=":arrow_backward:" src="https://camo.githubusercontent.com/afef7c72d3002ffd7863d4e203b609e60d2b2006/68747470733a2f2f6173736574732d63646e2e6769746875622e636f6d2f696d616765732f69636f6e732f656d6f6a692f756e69636f64652f323563302e706e67" height="20" width="20" align="absmiddle" data-canonical-src="https://assets-cdn.github.com/images/icons/emoji/unicode/25c0.png"> Zurück</a> <a href="/"><img class="emoji" title=":house:" alt=":house:" src="https://camo.githubusercontent.com/bf8c306ccd39e7aafcde0fb4e448ce8f3278fca9/68747470733a2f2f6173736574732d63646e2e6769746875622e636f6d2f696d616765732f69636f6e732f656d6f6a692f756e69636f64652f31663365302e706e67" height="20" width="20" align="absmiddle" data-canonical-src="https://assets-cdn.github.com/images/icons/emoji/unicode/1f3e0.png"></a> <a href="#">Vorwärts <img class="emoji" title=":arrow_forward:" alt=":arrow_forward:" src="https://camo.githubusercontent.com/2702b24e533c011f20d22aaf8c3a8d481f37dcea/68747470733a2f2f6173736574732d63646e2e6769746875622e636f6d2f696d616765732f69636f6e732f656d6f6a692f756e69636f64652f323562362e706e67" height="20" width="20" align="absmiddle" data-canonical-src="https://assets-cdn.github.com/images/icons/emoji/unicode/25b6.png"></a></p>
+
+
+
+### Links
+* [Markdown Mastering](https://guides.github.com/features/mastering-markdown)
+* [Emojis](https://gist.github.com/rxaviers/7360908)
+* [Kompatibilität](https://github.com/adam-p/markdown-here/wiki/Compatibility)
