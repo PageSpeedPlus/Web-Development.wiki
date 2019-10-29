@@ -2,6 +2,8 @@
   * [Ubuntu](https://github.com/PageSpeedPlus/ubuntu/wiki)
   * [WordPress](https://github.com/PageSpeedPlus/wp-code-snippets/wiki)
   * [Web Development](https://github.com/PageSpeedPlus/Web-Development/wiki)
+  * [HTML5](https://github.com/danielbieli/HTML5/wiki
+
 
 ### [Web Development](https://github.com/PageSpeedPlus/Web-Development/wiki)
 * [HTML](https://github.com/PageSpeedPlus/Web-Development/wiki/HTML)
@@ -12,8 +14,17 @@
 * [Markdown](https://github.com/PageSpeedPlus/Web-Development/wiki/Markdown)
 * [Links](https://github.com/PageSpeedPlus/Web-Development/wiki/Links)
 
-### Projekt Planung
-* [Content & Seiten](https://github.com/PageSpeedPlus/Web-Development/wiki/Content-Planung)
+
+### Business Websites
+* [Struktur & Inhalt](https://github.com/PageSpeedPlus/Web-Development/wiki/Content-Planung)
+  * [Startseite](/Content-Planung#Startseite)
+  * [Produkte/Dienstleistungen](/Content-Planung#Produkte-Dienstleistungen)
+  * [Über Mich/Uns](/Content-Planung#Über-Mich-Uns)
+  * [Impressum](/Content-Planung#Impressum)
+  * [Datenschutz](/Content-Planung#Datenschutz)
+  * [Ratgeber/Guide](/Content-Planung#Ratgeber/Guide)
+* [Local SEO](https://github.com/PageSpeedPlus/Web-Development/wiki/Local-SEO)
+
 
 ### Komponenten
 * [Preloader](https://github.com/PageSpeedPlus/Web-Development/wiki/Preloader)
