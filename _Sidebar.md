@@ -4,6 +4,15 @@
   * [Web Development](https://github.com/PageSpeedPlus/Web-Development/wiki)
   * [HTML5](https://github.com/danielbieli/HTML5/wiki)
 
+### Business Websites
+* [Struktur & Inhalt](https://github.com/PageSpeedPlus/Web-Development/wiki/Struktur-&-Inhalt)
+  * [Startseite](/Content-Planung#Startseite)
+  * [Produkte/Dienstleistungen](/Content-Planung#Produkte-Dienstleistungen)
+  * [Über Mich/Uns](/Content-Planung#Über-Mich-Uns)
+  * [Impressum](/Content-Planung#Impressum)
+  * [Datenschutz](/Content-Planung#Datenschutz)
+  * [Ratgeber/Guide](/Content-Planung#Ratgeber/Guide)
+* [Local SEO](https://github.com/PageSpeedPlus/Web-Development/wiki/Local-SEO)
 
 ### [Web Development](https://github.com/PageSpeedPlus/Web-Development/wiki)
 * [HTML](https://github.com/PageSpeedPlus/Web-Development/wiki/HTML)
@@ -21,14 +30,6 @@
 #### Performance
 * [Critical Path CSS (Above the fold)](https://github.com/PageSpeedPlus/Web-Development/wiki/Critical-Path-CSS-(Above-the-fold))
 
-### Business Websites
-* [Struktur & Inhalt](https://github.com/PageSpeedPlus/Web-Development/wiki/Struktur-&-Inhalt)
-  * [Startseite](/Content-Planung#Startseite)
-  * [Produkte/Dienstleistungen](/Content-Planung#Produkte-Dienstleistungen)
-  * [Über Mich/Uns](/Content-Planung#Über-Mich-Uns)
-  * [Impressum](/Content-Planung#Impressum)
-  * [Datenschutz](/Content-Planung#Datenschutz)
-  * [Ratgeber/Guide](/Content-Planung#Ratgeber/Guide)
-* [Local SEO](https://github.com/PageSpeedPlus/Web-Development/wiki/Local-SEO)
+
 
 
