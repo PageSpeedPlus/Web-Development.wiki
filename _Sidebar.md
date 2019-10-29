@@ -32,6 +32,6 @@
 #### Performance
 * [Critical Path CSS (Above the fold)](https://github.com/PageSpeedPlus/Web-Development/wiki/Critical-Path-CSS-(Above-the-fold))
 
-
+#### [SEO](https://github.com/PageSpeedPlus/Web-Development/wiki/SEO)
 
 
