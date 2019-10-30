@@ -3,6 +3,7 @@
 - Marketing Funnel: Bottom of the funnel
 - Suchintention: ich suche einen Dienstleister X
 - Keywords: für kommerzielle Keywords wie z.B. seo agentur
+- Schema.org: **Local Business & Review Snippets** (Nur wenn 1 Location, sonst 1 Unterseite pro Standort erstellen)
 
 ### Inhalt:
 * Über uns
