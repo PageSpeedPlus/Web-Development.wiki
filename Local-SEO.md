@@ -24,6 +24,10 @@ Google My Business steht im Zentrum von Local SEO. Man sollte also versuchen so 
 - Alle Daten ausfüllen und überall einheitlich verwenden
 - Die richtigen Fotos, weil Google rotiert die Bilder!
 - Google Posts
+#### Quellen & Ressourcen
+* [Google My Business Hilfe](https://support.google.com/business#topic=4539639)
+* [Der ultimative Google My Business Videokurs komplett in deutsch - Wird fortlaufend gepflegt](https://www.youtube.com/playlist?list=PLfYeoPCdeljXScqWT6yjKwVbRJaSS5UCg) 
+* [Think with Google DACH](https://www.youtube.com/playlist?list=PLsrslEYF3LSrMr0UjfXjbnTvxXwpA0E5P)
 
 
 ## Unternehmensnennungen und lokales Linkbuilding
