@@ -23,6 +23,9 @@
 ## Über Mich/Uns
 * Unternehmen, Team und/oder Person vorstellen
 * Ergebnisse / Referenzen
+#### Quellen & Inspiration
+  * [15 der besten "Über uns" & "Über mich" Seiten und wie Sie sich selbstständig machen können.](https://blog.hubspot.com/marketing/remarkable-about-us-page-examples)
+
 
 ## Impressum
 
