@@ -17,6 +17,7 @@ Google My Business steht im Zentrum von Local SEO. Man sollte also versuchen so 
  
 ## Google My Business optimieren
 
+- [Eintrag anlegen](https://www.google.com/business/)
 - Eintrag verifizieren per Post
 - Die richtige Kategorie wählen mit der Liste vom Local SEO Guru Blumenthal - [Die vollständige Liste aller Google My Business Kategorien auf Deutsch](https://medium.com/@wukonigcom/local-seo-google-my-business-kategorien-f1ff785f273e)
 - Den offiziellen Firmennamen nutzen, wenn nötig + Keyword-optimierte Extension (Beispiel: Müller AG - SEO Agentur)
