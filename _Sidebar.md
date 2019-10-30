@@ -12,7 +12,7 @@
   * [Über Mich/Uns](https://github.com/PageSpeedPlus/Web-Development/wiki/Struktur-&-Inhalt#%C3%9Cber-michuns)
   * [Impressum](https://github.com/PageSpeedPlus/Web-Development/wiki/Struktur-&-Inhalt#Impressum)
   * [Datenschutz](https://github.com/PageSpeedPlus/Web-Development/wiki/Struktur-&-Inhalt#Datenschutz)
-  * [Ratgeber/Guide](https://github.com/PageSpeedPlus/Web-Development/wiki/Struktur-&-Inhalt#Ratgeber/Guide)
+  * [Ratgeber/Guide](https://github.com/PageSpeedPlus/Web-Development/wiki/Struktur-&-Inhalt#ratgeberguide-corner-stone-content)
 * [Local SEO](https://github.com/PageSpeedPlus/Web-Development/wiki/Local-SEO)
 
 ### [Web Development](https://github.com/PageSpeedPlus/Web-Development/wiki)
