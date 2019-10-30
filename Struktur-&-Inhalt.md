@@ -1,9 +1,21 @@
 ## Startseite:
-- z.B. https://www.evergreenmedia.at/
+
 - Marketing Funnel: Bottom of the funnel
 - Suchintention: ich suche einen Dienstleister X
-- Keywords: für kommerzielle Keywords wie z.B. seo agentur 
-- Inhalt: USPs hervorheben, Über uns, Werte, Leistungsübersicht, Referenzen, Kundenstimmen, Qualifikationen
+- Keywords: für kommerzielle Keywords wie z.B. seo agentur
+
+### Inhalt:
+* Über uns
+* Werte
+* Leistungsübersicht
+* Referenzen
+* Kundenstimmen
+* Qualifikationen
+
+#### Quellen & Inspiration
+* [Do Review Stars on Google Help Click-Through Rate? [Original Study]](https://conversionxl.com/research-study/review-stars-google-help-click-rate-study/)
+* [Local Businesses: Get Review Snippets in Google with aggregateRating Schema](https://whitespark.ca/blog/how-to-use-aggregate-review-schema-to-get-stars-in-the-serps/)
+
 
 ### Location Pages:
 - z.B. https://www.myplace.at/ort/wien
