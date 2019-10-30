@@ -7,12 +7,12 @@
 
 ### Business Websites
 * [Struktur & Inhalt](https://github.com/PageSpeedPlus/Web-Development/wiki/Struktur-&-Inhalt)
-  * [Startseite](/Content-Planung#Startseite)
-  * [Produkte/Dienstleistungen](/Content-Planung#Produkte-Dienstleistungen)
-  * [Über Mich/Uns](/Content-Planung#Über-Mich-Uns)
-  * [Impressum](/Content-Planung#Impressum)
-  * [Datenschutz](/Content-Planung#Datenschutz)
-  * [Ratgeber/Guide](/Content-Planung#Ratgeber/Guide)
+  * [Startseite](https://github.com/PageSpeedPlus/Web-Development/wiki/Struktur-&-Inhalt#Startseite)
+  * [Produkte/Dienstleistungen](https://github.com/PageSpeedPlus/Web-Development/wiki/Struktur-&-Inhalt#Produkte-Dienstleistungen)
+  * [Über Mich/Uns](https://github.com/PageSpeedPlus/Web-Development/wiki/Struktur-&-Inhalt#%C3%9Cber-michuns)
+  * [Impressum](https://github.com/PageSpeedPlus/Web-Development/wiki/Struktur-&-Inhalt#Impressum)
+  * [Datenschutz](https://github.com/PageSpeedPlus/Web-Development/wiki/Struktur-&-Inhalt#Datenschutz)
+  * [Ratgeber/Guide](https://github.com/PageSpeedPlus/Web-Development/wiki/Struktur-&-Inhalt#Ratgeber/Guide)
 * [Local SEO](https://github.com/PageSpeedPlus/Web-Development/wiki/Local-SEO)
 
 ### [Web Development](https://github.com/PageSpeedPlus/Web-Development/wiki)
