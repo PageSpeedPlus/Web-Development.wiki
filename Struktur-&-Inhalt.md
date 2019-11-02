@@ -62,6 +62,9 @@
 ## Wichtige Seiten für Conversions, die oft vernachlässigt werden:
 - Presse
 - HTML Sitemap
+#### Quellen & Inspiration
+* [Onlinepräsenz optimieren und Käufererwartungen erfüllen](https://growmystore.thinkwithgoogle.com/intl/de_de)
+
 
 
 ***
