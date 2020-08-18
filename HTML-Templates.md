@@ -5,7 +5,7 @@
 <html lang="de-CH">
     <head>
         <meta charset="utf-8">
-        <title>Minimal Valid HTML5</title>
+        <title>Minimal Valid HTML5 & CSS3</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
     </head>
     <body>
