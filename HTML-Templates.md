@@ -13,6 +13,49 @@
 </html>
 ```
 
+```css
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-size: 18px;
+}
+
+article {
+  font-size: 1rem;
+}
+
+@media screen and (max-width: 600px) {
+  body,
+  html {
+    font-size: 48%;
+  }
+}
+
+@media screen and (min-width: 600px) {
+  body,
+  html {
+    font-size: 53%;
+  }
+}
+
+@media screen and (min-width: 800px) {
+  body,
+  html {
+    font-size: 57%;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  body,
+  html {
+    font-size: 70%;
+  }
+}
+
+
+```
+
 ## Meta Refresh - HTML Weiterleitung
 
 ```html
